@@ -1,7 +1,7 @@
 # Proyecto 01: Optimización de Memoria con ZRAM y Servicios de Red en Debian
 
 ## Infraestructura Implementada
-1. **Servidor de Producción Headless (`Dell Latitude E5550`):**
+1. **Servidor de Producción Headless (`Dell Latitude E5500`):**
    - **Hardware:** 4 GB RAM, 120 GB SSD.
    - **Sistema:** Debian 12 (sin entorno gráfico para minimizar consumo de RAM).
    - **Servicios:** DNS Sinkhole (**Pi-hole**), acceso remoto seguro (**Tailscale / SSH**) y alojamiento web.

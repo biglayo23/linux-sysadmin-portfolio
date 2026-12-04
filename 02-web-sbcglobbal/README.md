@@ -1,7 +1,7 @@
 # Proyecto 02: Despliegue de Sitio Web en Producción (sbcglobbal.org)
 
 ## Arquitectura
-- **Servidor:** Dell Latitude E5550 (Debian 12 Headless)
+- **Servidor:** Dell Latitude E5500 (Debian 12 Headless)
 - **Servidor Web:** Apache2 (VirtualHost configurado)
 - **Base de Datos:** MariaDB con usuario dedicado de privilegios mínimos
 - **CMS:** WordPress
